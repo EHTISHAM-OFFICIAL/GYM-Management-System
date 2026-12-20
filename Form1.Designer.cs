@@ -1,37 +1,28 @@
-﻿namespace GYM_Management_System
+﻿
+namespace GYM_Management_System
 {
     partial class Form1
     {
-        /// <summary>
-        ///  Required designer variable.
-        /// </summary>
         private System.ComponentModel.IContainer components = null;
 
-        /// <summary>
-        ///  Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool disposing)
         {
-            if (disposing && (components != null))
+            if (disposing && components != null)
             {
                 components.Dispose();
             }
+
             base.Dispose(disposing);
         }
 
         #region Windows Form Designer generated code
 
-        /// <summary>
-        ///  Required method for Designer support - do not modify
-        ///  the contents of this method with the code editor.
-        /// </summary>
         private void InitializeComponent()
         {
             menuStrip1 = new MenuStrip();
             membersToolStripMenuItem = new ToolStripMenuItem();
             trainersToolStripMenuItem = new ToolStripMenuItem();
-            suToolStripMenuItem = new ToolStripMenuItem();
+            membershipPlansToolStripMenuItem = new ToolStripMenuItem();
             subscriptionsToolStripMenuItem = new ToolStripMenuItem();
             paymentsToolStripMenuItem = new ToolStripMenuItem();
             pnlContent = new Panel();
@@ -40,7 +31,7 @@
             // 
             // menuStrip1
             // 
-            menuStrip1.Items.AddRange(new ToolStripItem[] { membersToolStripMenuItem, trainersToolStripMenuItem, suToolStripMenuItem, subscriptionsToolStripMenuItem, paymentsToolStripMenuItem });
+            menuStrip1.Items.AddRange(new ToolStripItem[] { membersToolStripMenuItem, trainersToolStripMenuItem, membershipPlansToolStripMenuItem, subscriptionsToolStripMenuItem, paymentsToolStripMenuItem });
             menuStrip1.Location = new Point(0, 0);
             menuStrip1.Name = "menuStrip1";
             menuStrip1.Size = new Size(1084, 24);
@@ -61,23 +52,26 @@
             trainersToolStripMenuItem.Text = "Trainers";
             trainersToolStripMenuItem.Click += trainersToolStripMenuItem_Click;
             // 
-            // suToolStripMenuItem
+            // membershipPlansToolStripMenuItem
             // 
-            suToolStripMenuItem.Name = "suToolStripMenuItem";
-            suToolStripMenuItem.Size = new Size(117, 20);
-            suToolStripMenuItem.Text = "Membership Plans";
+            membershipPlansToolStripMenuItem.Name = "membershipPlansToolStripMenuItem";
+            membershipPlansToolStripMenuItem.Size = new Size(117, 20);
+            membershipPlansToolStripMenuItem.Text = "Membership Plans";
+            membershipPlansToolStripMenuItem.Click += membershipPlansToolStripMenuItem_Click;
             // 
             // subscriptionsToolStripMenuItem
             // 
             subscriptionsToolStripMenuItem.Name = "subscriptionsToolStripMenuItem";
             subscriptionsToolStripMenuItem.Size = new Size(90, 20);
             subscriptionsToolStripMenuItem.Text = "Subscriptions";
+            subscriptionsToolStripMenuItem.Click += subscriptionsToolStripMenuItem_Click;
             // 
             // paymentsToolStripMenuItem
             // 
             paymentsToolStripMenuItem.Name = "paymentsToolStripMenuItem";
             paymentsToolStripMenuItem.Size = new Size(71, 20);
             paymentsToolStripMenuItem.Text = "Payments";
+            paymentsToolStripMenuItem.Click += paymentsToolStripMenuItem_Click;
             // 
             // pnlContent
             // 
@@ -110,7 +104,7 @@
         private MenuStrip menuStrip1;
         private ToolStripMenuItem membersToolStripMenuItem;
         private ToolStripMenuItem trainersToolStripMenuItem;
-        private ToolStripMenuItem suToolStripMenuItem;
+        private ToolStripMenuItem membershipPlansToolStripMenuItem;
         private ToolStripMenuItem subscriptionsToolStripMenuItem;
         private ToolStripMenuItem paymentsToolStripMenuItem;
         private Panel pnlContent;

@@ -11,7 +11,6 @@ namespace GYM_Management_System
             InitializeComponent();
         }
 
-
         private void membersToolStripMenuItem_Click(object sender, EventArgs e)
         {
             pnlContent.Controls.Clear();
@@ -23,10 +22,8 @@ namespace GYM_Management_System
             membersForm.Dock = DockStyle.Fill;
 
             pnlContent.Controls.Add(membersForm);
-
             membersForm.Show();
         }
-
 
         private void trainersToolStripMenuItem_Click(object sender, EventArgs e)
         {
@@ -42,5 +39,48 @@ namespace GYM_Management_System
             trainersForm.Show();
         }
 
+        private void membershipPlansToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            pnlContent.Controls.Clear();
+
+            MembershipPlansForm plansForm = new MembershipPlansForm();
+
+            plansForm.TopLevel = false;
+            plansForm.FormBorderStyle = FormBorderStyle.None;
+            plansForm.Dock = DockStyle.Fill;
+
+            pnlContent.Controls.Add(plansForm);
+            plansForm.Show();
+        }
+
+
+        private void subscriptionsToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            pnlContent.Controls.Clear();
+
+            SubscriptionsForm form = new SubscriptionsForm();
+
+            form.TopLevel = false;
+            form.FormBorderStyle = FormBorderStyle.None;
+            form.Dock = DockStyle.Fill;
+
+            pnlContent.Controls.Add(form);
+            form.Show();
+        }
+
+
+        private void paymentsToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            pnlContent.Controls.Clear();
+
+            PaymentsForm form = new PaymentsForm();
+
+            form.TopLevel = false;
+            form.FormBorderStyle = FormBorderStyle.None;
+            form.Dock = DockStyle.Fill;
+
+            pnlContent.Controls.Add(form);
+            form.Show();
+        }
     }
 }

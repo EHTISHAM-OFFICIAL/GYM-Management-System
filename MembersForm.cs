@@ -1,7 +1,4 @@
 ﻿
-using System;
-using System.Windows.Forms;
-
 namespace GYM_Management_System
 {
     public partial class MembersForm : Form
@@ -20,18 +17,15 @@ namespace GYM_Management_System
                     "Please enter the member's first and last name.",
                     "Missing Information",
                     MessageBoxButtons.OK,
-                    MessageBoxIcon.Warning
-                );
-
+                    MessageBoxIcon.Warning);
                 return;
             }
 
             MessageBox.Show(
-                "Member information submitted successfully!",
+                "Member information saved successfully!",
                 "Success",
                 MessageBoxButtons.OK,
-                MessageBoxIcon.Information
-            );
+                MessageBoxIcon.Information);
         }
 
         private void btnClear_Click(object sender, EventArgs e)
@@ -51,7 +45,7 @@ namespace GYM_Management_System
 
         private void btnClose_Click(object sender, EventArgs e)
         {
-            this.Close();
+            Close();
         }
     }
 }
