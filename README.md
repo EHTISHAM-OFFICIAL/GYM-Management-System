@@ -143,10 +143,14 @@ The current version uses demonstration data and in-memory records. Database inte
 
 GitHub: [@EHTISHAM-OFFICIAL](https://github.com/EHTISHAM-OFFICIAL)
 
----
+<div align="center">
 
-\<p align="center">   \<b>Built with 💙 using C# and Windows Forms\</b>   \<br>   \<i>Making gym management simpler, one feature at a time.\</i> \</p>
+💙 Built with C# and Windows Forms
 
----
+Making gym management simpler, one feature at a time.
+
+⭐ If you find this project interesting, consider giving it a star!
+
+</div>
 
 \<p align="center">   ⭐ If you find this project interesting, consider giving it a star! \</p>
