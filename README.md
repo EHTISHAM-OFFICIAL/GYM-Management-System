@@ -153,4 +153,3 @@ Making gym management simpler, one feature at a time.
 
 </div>
 
-\<p align="center">   ⭐ If you find this project interesting, consider giving it a star! \</p>
